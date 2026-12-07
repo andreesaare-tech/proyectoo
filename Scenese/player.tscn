@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://chjux7hum4n7r" path="res://sprites/knight.png" id="1_vevpc"]
 [ext_resource type="Script" uid="uid://c1wut0dj2ycpp" path="res://Scripts/player.gd" id="1_xabcy"]
+[ext_resource type="AudioStream" uid="uid://ckj1c5wg8vxgp" path="res://sounds/jump.wav" id="3_h6svf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vevpc"]
 atlas = ExtResource("1_vevpc")
@@ -268,3 +269,6 @@ metadata/_edit_group_ = true
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1514189817]
 position = Vector2(0, 5)
 shape = SubResource("CircleShape2D_d480c")
+
+[node name="SonidoSalto" type="AudioStreamPlayer2D" parent="." unique_id=488046888]
+stream = ExtResource("3_h6svf")
