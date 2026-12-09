@@ -1,18 +1,13 @@
 extends Area2D
 
 
-@onready var timer: Timer = $Timer
-
-
 func _on_body_entered(body: Node2D) -> void:
+	# Solo le hace daño al jugador (no al slime ni a otras cosas).
+	if body.name != "Player":
+		return
 	print("haz muerto")
-	Global.vidas -= 1
-	print("Vidas: ", Global.vidas)
-	if Global.vidas <= 0:
-		print("¡Game Over!")
-		Global.vidas = 3
-	timer.start()
+	Global.perder_vida()
 
 
 func _on_timer_timeout() -> void:
-	get_tree().reload_current_scene()
+	pass # El reinicio del nivel ahora lo hace Global.perder_vida()

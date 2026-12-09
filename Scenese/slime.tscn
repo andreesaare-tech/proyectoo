@@ -1,6 +1,20 @@
 [gd_scene format=3 uid="uid://cesrwtfyry1uo"]
 
 [ext_resource type="Texture2D" uid="uid://bf0tyfr0hhc8w" path="res://sprites/slime_purple.png" id="1_gwpt4"]
+[ext_resource type="Script" path="res://Scripts/slime.gd" id="2_slime"]
+[ext_resource type="Shader" path="res://shaders/destello.gdshader" id="3_shader"]
+[ext_resource type="PackedScene" uid="uid://4rl1gyn1wngn" path="res://zone_kill.tscn" id="4_kill"]
+[ext_resource type="AudioStream" uid="uid://bfb3kb2uhsd14" path="res://sounds/hurt.wav" id="5_hurt"]
+[ext_resource type="AudioStream" uid="uid://crvcvmojrbjsx" path="res://sounds/explosion.wav" id="6_boom"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_destello"]
+resource_local_to_scene = true
+shader = ExtResource("3_shader")
+shader_parameter/color_destello = Color(1, 1, 1, 1)
+shader_parameter/intensidad = 0.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_killzone"]
+radius = 6.0
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8phdp"]
 radius = 7.0
@@ -109,6 +123,7 @@ animations = [{
 }]
 
 [node name="Slime" type="CharacterBody2D" unique_id=1169087734]
+script = ExtResource("2_slime")
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1139251667]
@@ -117,5 +132,26 @@ shape = SubResource("CapsuleShape2D_8phdp")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=456575114]
 sprite_frames = SubResource("SpriteFrames_bi5xw")
-animation = &"hitdamage"
+material = SubResource("ShaderMaterial_destello")
+animation = &"idle"
 autoplay = "idle"
+
+[node name="RayCastDerecha" type="RayCast2D" parent="."]
+position = Vector2(0, 3)
+target_position = Vector2(12, 0)
+
+[node name="RayCastIzquierda" type="RayCast2D" parent="."]
+position = Vector2(0, 3)
+target_position = Vector2(-12, 0)
+
+[node name="Killzone" parent="." instance=ExtResource("4_kill")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone"]
+position = Vector2(0, 5)
+shape = SubResource("CircleShape2D_killzone")
+
+[node name="SonidoDano" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5_hurt")
+
+[node name="SonidoMuerte" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("6_boom")

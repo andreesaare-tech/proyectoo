@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bfheq3mytxx1v"]
+
+[ext_resource type="Script" path="res://Scripts/fv_attack_efect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://cvavsh87wikht" path="res://efectos/Effects atlas.png" id="1_wtcfe"]
+[ext_resource type="AudioStream" uid="uid://ce2i24bmcj2fh" path="res://recursosdeclase3videojuegos/sword-slash.mp3" id="2_slash"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bi5xw"]
+radius = 8.0
+
+[node name="attackEfect" type="Area2D" unique_id=1448450510]
+script = ExtResource("1_script")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2018546446]
+rotation = 3.1415927
+scale = Vector2(0.12, 0.12)
+texture = ExtResource("1_wtcfe")
+region_enabled = true
+region_rect = Rect2(0, 704, 248, 160)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=989266239]
+shape = SubResource("CircleShape2D_bi5xw")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1603922913]
+stream = ExtResource("2_slash")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

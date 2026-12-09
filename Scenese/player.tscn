@@ -2,7 +2,50 @@
 
 [ext_resource type="Texture2D" uid="uid://chjux7hum4n7r" path="res://sprites/knight.png" id="1_vevpc"]
 [ext_resource type="Script" uid="uid://c1wut0dj2ycpp" path="res://Scripts/player.gd" id="1_xabcy"]
+[ext_resource type="Texture2D" uid="uid://bq02sfws7ksw8" path="res://recursosdeclase3videojuegos/knightV3.png" id="2_kmjmb"]
 [ext_resource type="AudioStream" uid="uid://ckj1c5wg8vxgp" path="res://sounds/jump.wav" id="3_h6svf"]
+[ext_resource type="AudioStream" uid="uid://cdwb3xf8elhjv" path="res://sounds/tap.wav" id="4_tap"]
+[ext_resource type="PackedScene" uid="uid://bfheq3mytxx1v" path="res://Scenese/attack_efect.tscn" id="5_attack"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jgsi3"]
+atlas = ExtResource("2_kmjmb")
+region = Rect2(0, 288, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_14ss0"]
+atlas = ExtResource("2_kmjmb")
+region = Rect2(32, 288, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ywu0"]
+atlas = ExtResource("2_kmjmb")
+region = Rect2(64, 288, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_360r0"]
+atlas = ExtResource("2_kmjmb")
+region = Rect2(96, 288, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4kxva"]
+atlas = ExtResource("2_kmjmb")
+region = Rect2(128, 288, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sr5g1"]
+atlas = ExtResource("2_kmjmb")
+region = Rect2(160, 288, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b6k1e"]
+atlas = ExtResource("2_kmjmb")
+region = Rect2(0, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_455qi"]
+atlas = ExtResource("2_kmjmb")
+region = Rect2(32, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_827hv"]
+atlas = ExtResource("2_kmjmb")
+region = Rect2(64, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4whb"]
+atlas = ExtResource("2_kmjmb")
+region = Rect2(96, 224, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vevpc"]
 atlas = ExtResource("1_vevpc")
@@ -136,6 +179,46 @@ region = Rect2(224, 96, 32, 32)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_jgsi3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_14ss0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ywu0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_360r0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4kxva")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sr5g1")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b6k1e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_455qi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_827hv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p4whb")
+}],
+"loop": 1,
+"name": &"death",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_vevpc")
 }, {
 "duration": 1.0,
@@ -256,14 +339,13 @@ radius = 5.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1412586956]
 script = ExtResource("1_xabcy")
+attack_efect_scene = ExtResource("5_attack")
 metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=131922606]
 sprite_frames = SubResource("SpriteFrames_nag3x")
-animation = &"hit"
+animation = &"idle"
 autoplay = "idle"
-frame = 3
-frame_progress = 1.0
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1514189817]
@@ -272,3 +354,12 @@ shape = SubResource("CircleShape2D_d480c")
 
 [node name="SonidoSalto" type="AudioStreamPlayer2D" parent="." unique_id=488046888]
 stream = ExtResource("3_h6svf")
+
+[node name="RayCastAtaque" type="RayCast2D" parent="." unique_id=542188312]
+position = Vector2(0, 5)
+target_position = Vector2(20, 0)
+
+[node name="SonidoAtaque" type="AudioStreamPlayer2D" parent="." unique_id=1332379228]
+stream = ExtResource("4_tap")
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
