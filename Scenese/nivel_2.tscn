@@ -14,6 +14,8 @@
 [ext_resource type="PackedScene" path="res://Scenese/nivel2/arbol_redondo_humeante.tscn" id="12_arbol_redondo_humeante"]
 [ext_resource type="PackedScene" path="res://Scenese/nivel2/arbusto_vapor.tscn" id="13_arbusto_vapor"]
 [ext_resource type="PackedScene" path="res://Scenese/nivel2/tronco_humeante.tscn" id="14_tronco_humeante"]
+[ext_resource type="PackedScene" path="res://coin.tscn" id="monedas_coin"]
+[ext_resource type="PackedScene" path="res://Scenese/hud_palabra.tscn" id="hud_palabra"]
 
 [sub_resource type="WorldBoundaryShape2D" id="Boundary_piso"]
 
@@ -267,7 +269,7 @@ position = Vector2(20, -10)
 zoom = Vector2(4, 4)
 limit_left = 0
 limit_top = -320
-limit_right = 2352
+limit_right = 3728
 limit_bottom = 96
 
 [node name="Musica" type="AudioStreamPlayer2D" parent="Player" unique_id=1320922569]
@@ -285,3 +287,81 @@ tile_set = ExtResource("2_tileset")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ZoneKill" unique_id=558909346]
 position = Vector2(0, 60)
 shape = SubResource("Boundary_kill")
+
+[node name="Monedas" type="Node2D" parent="."]
+
+[node name="Moneda1" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(104, -8)
+
+[node name="Moneda2" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(328, -8)
+
+[node name="Moneda3" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(424, -40)
+
+[node name="Moneda4" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(472, -56)
+
+[node name="Moneda5" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(536, -24)
+
+[node name="Moneda6" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(600, -24)
+
+[node name="Moneda7" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(664, -56)
+
+[node name="Moneda8" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(712, -88)
+
+[node name="Moneda9" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(760, -120)
+
+[node name="Moneda10" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(824, -120)
+
+[node name="Moneda11" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(872, -120)
+
+[node name="Moneda12" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(968, -120)
+
+[node name="Moneda13" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1080, -88)
+
+[node name="Moneda14" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1144, -88)
+
+[node name="Moneda15" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1208, -72)
+
+[node name="Moneda16" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1272, -72)
+
+[node name="Moneda17" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1416, -120)
+
+[node name="Moneda18" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1480, -120)
+
+[node name="Moneda19" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1576, -136)
+
+[node name="Moneda20" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1688, -120)
+
+[node name="Moneda21" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1768, -88)
+
+[node name="Moneda22" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1832, -88)
+
+[node name="Moneda23" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(1992, -152)
+
+[node name="Moneda24" parent="Monedas" instance=ExtResource("monedas_coin")]
+position = Vector2(2216, -88)
+
+[node name="HudPalabra" parent="." instance=ExtResource("hud_palabra")]
+frase = "APAGA LA FOGATA\nANTES DE IRTE"
+siguiente_nivel = "res://Scenese/nivel_3.tscn"

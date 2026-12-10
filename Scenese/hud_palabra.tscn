@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/hud_palabra.gd" id="1_hud"]
+[ext_resource type="FontFile" path="res://fonts/PixelOperator8.ttf" id="2_font"]
+
+[sub_resource type="FontVariation" id="FontEspaciada"]
+base_font = ExtResource("2_font")
+spacing_glyph = 8
+
+[node name="HudPalabra" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_hud")
+
+[node name="Texto" type="Label" parent="."]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -110.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 0.84, 0.2, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.05, 0.05, 1)
+theme_override_constants/outline_size = 12
+theme_override_constants/line_spacing = 8
+theme_override_fonts/font = SubResource("FontEspaciada")
+theme_override_font_sizes/font_size = 32
+text = "__ _____ ______
+______ ______"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Mensaje" type="Label" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -50.0
+offset_right = 500.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.05, 0.05, 1)
+theme_override_constants/outline_size = 14
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 44
+text = "¡FRASE COMPLETA!"
+horizontal_alignment = 1
+vertical_alignment = 1
