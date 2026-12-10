@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/fondo_incendio.gd" id="1_fondo"]
+[ext_resource type="Texture2D" path="res://sprites/nivel2/fondo2_cielo.png" id="2_cielo"]
+[ext_resource type="Texture2D" path="res://sprites/nivel2/fondo2_montanas.png" id="3_mont"]
+[ext_resource type="Texture2D" path="res://sprites/nivel2/fondo2_bosque.png" id="4_bosque"]
+
+[node name="FondoNivel2" type="CanvasLayer"]
+layer = -10
+script = ExtResource("1_fondo")
+
+[node name="Cielo" type="TextureRect" parent="."]
+texture_repeat = 2
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+texture = ExtResource("2_cielo")
+stretch_mode = 1
+
+[node name="Montanas" type="TextureRect" parent="."]
+texture_repeat = 2
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+texture = ExtResource("3_mont")
+stretch_mode = 1
+
+[node name="Bosque" type="TextureRect" parent="."]
+texture_repeat = 2
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+texture = ExtResource("4_bosque")
+stretch_mode = 1

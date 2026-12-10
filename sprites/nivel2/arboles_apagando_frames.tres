@@ -1,0 +1,138 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bwnreo7to8gn1"]
+
+[ext_resource type="Texture2D" uid="uid://bvst6jkpdjl10" path="res://sprites/nivel2/arboles_apagando.png" id="1_tex"]
+
+[sub_resource type="AtlasTexture" id="at_arbol_humeante_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_humeante_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_humeante_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_humeante_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_redondo_humeante_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_redondo_humeante_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_redondo_humeante_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_redondo_humeante_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_vapor_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_vapor_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_vapor_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_vapor_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_tronco_humeante_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 144, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_tronco_humeante_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 144, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_tronco_humeante_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 144, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_tronco_humeante_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 144, 32, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_arbol_humeante_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_humeante_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_humeante_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_humeante_3")
+}],
+"loop": 1,
+"name": &"arbol_humeante",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_arbol_redondo_humeante_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_redondo_humeante_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_redondo_humeante_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_redondo_humeante_3")
+}],
+"loop": 1,
+"name": &"arbol_redondo_humeante",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_arbusto_vapor_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbusto_vapor_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbusto_vapor_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbusto_vapor_3")
+}],
+"loop": 1,
+"name": &"arbusto_vapor",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_tronco_humeante_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_tronco_humeante_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_tronco_humeante_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_tronco_humeante_3")
+}],
+"loop": 1,
+"name": &"tronco_humeante",
+"speed": 6.0
+}]

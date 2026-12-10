@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dxs2iilomyjm3"]
 
-[ext_resource type="Texture2D" uid="uid://chjux7hum4n7r" path="res://sprites/knight.png" id="1_vevpc"]
+[ext_resource type="Texture2D" path="res://sprites/jugador/knight_bombero.png" id="1_vevpc"]
 [ext_resource type="Script" uid="uid://c1wut0dj2ycpp" path="res://Scripts/player.gd" id="1_xabcy"]
-[ext_resource type="Texture2D" uid="uid://bq02sfws7ksw8" path="res://recursosdeclase3videojuegos/knightV3.png" id="2_kmjmb"]
+[ext_resource type="Texture2D" path="res://sprites/jugador/knightV3_bombero.png" id="2_kmjmb"]
 [ext_resource type="AudioStream" uid="uid://ckj1c5wg8vxgp" path="res://sounds/jump.wav" id="3_h6svf"]
 [ext_resource type="AudioStream" uid="uid://cdwb3xf8elhjv" path="res://sounds/tap.wav" id="4_tap"]
 [ext_resource type="PackedScene" uid="uid://bfheq3mytxx1v" path="res://Scenese/attack_efect.tscn" id="5_attack"]

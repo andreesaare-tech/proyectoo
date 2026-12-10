@@ -1,0 +1,138 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bx4e2iyalwr57"]
+
+[ext_resource type="Texture2D" uid="uid://7wa3g0w8jmyb" path="res://sprites/nivel3/arboles_bonitos.png" id="1_tex"]
+
+[sub_resource type="AtlasTexture" id="at_arbol_frondoso_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_frondoso_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_frondoso_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_frondoso_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_flores_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_flores_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_flores_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_flores_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_cerezo_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_cerezo_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_cerezo_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_cerezo_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_pino_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 144, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_pino_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 144, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_pino_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 144, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_pino_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 144, 32, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_arbol_frondoso_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_frondoso_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_frondoso_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_frondoso_3")
+}],
+"loop": 1,
+"name": &"arbol_frondoso",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_arbusto_flores_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbusto_flores_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbusto_flores_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbusto_flores_3")
+}],
+"loop": 1,
+"name": &"arbusto_flores",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_cerezo_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_cerezo_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_cerezo_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_cerezo_3")
+}],
+"loop": 1,
+"name": &"cerezo",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_pino_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_pino_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_pino_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_pino_3")
+}],
+"loop": 1,
+"name": &"pino",
+"speed": 3.0
+}]

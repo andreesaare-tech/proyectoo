@@ -1,6 +1,6 @@
-[gd_resource type="SpriteFrames" format=3]
+[gd_resource type="SpriteFrames" format=3 uid="uid://bxm1b8p0qi0og"]
 
-[ext_resource type="Texture2D" path="res://sprites/incendio/fuego_y_humo.png" id="1_tex"]
+[ext_resource type="Texture2D" uid="uid://bv6omx0slds40" path="res://sprites/incendio/fuego_y_humo.png" id="1_tex"]
 
 [sub_resource type="AtlasTexture" id="at_fuego_0"]
 atlas = ExtResource("1_tex")
@@ -49,7 +49,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("at_fuego_3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"fuego",
 "speed": 8.0
 }, {
@@ -66,7 +66,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("at_humo_3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"humo",
 "speed": 8.0
 }]

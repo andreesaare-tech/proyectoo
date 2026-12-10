@@ -1,0 +1,237 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bn4tu0tg53pqg"]
+
+[ext_resource type="Texture2D" uid="uid://cio4dy7xvwu76" path="res://sprites/nivel3/flores_mariposas.png" id="1_tex"]
+
+[sub_resource type="AtlasTexture" id="at_brillo_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_brillo_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(16, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_brillo_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_brillo_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(48, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_amarilla_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_amarilla_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_amarilla_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_amarilla_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_azul_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_azul_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(16, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_azul_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_azul_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(48, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_roja_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_roja_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_roja_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_flor_roja_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_amarilla_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_amarilla_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(16, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_amarilla_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_amarilla_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(48, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_azul_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_azul_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(16, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_azul_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_azul_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(48, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_rosa_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_rosa_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(16, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_rosa_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_mariposa_rosa_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(48, 48, 16, 16)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_brillo_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_brillo_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_brillo_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_brillo_3")
+}],
+"loop": 1,
+"name": &"brillo",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_flor_amarilla_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_flor_amarilla_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_flor_amarilla_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_flor_amarilla_3")
+}],
+"loop": 1,
+"name": &"flor_amarilla",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_flor_azul_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_flor_azul_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_flor_azul_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_flor_azul_3")
+}],
+"loop": 1,
+"name": &"flor_azul",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_flor_roja_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_flor_roja_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_flor_roja_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_flor_roja_3")
+}],
+"loop": 1,
+"name": &"flor_roja",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_mariposa_amarilla_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_mariposa_amarilla_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_mariposa_amarilla_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_mariposa_amarilla_3")
+}],
+"loop": 1,
+"name": &"mariposa_amarilla",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_mariposa_azul_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_mariposa_azul_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_mariposa_azul_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_mariposa_azul_3")
+}],
+"loop": 1,
+"name": &"mariposa_azul",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_mariposa_rosa_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_mariposa_rosa_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_mariposa_rosa_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_mariposa_rosa_3")
+}],
+"loop": 1,
+"name": &"mariposa_rosa",
+"speed": 4.0
+}]

@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://sprites/nivel2/arboles_apagando_frames.tres" id="1_frames"]
+[ext_resource type="Script" path="res://Scripts/animacion_aleatoria.gd" id="2_anim"]
+
+[node name="TroncoHumeante" type="AnimatedSprite2D"]
+sprite_frames = ExtResource("1_frames")
+animation = &"tronco_humeante"
+autoplay = "tronco_humeante"
+offset = Vector2(0, -24)
+script = ExtResource("2_anim")

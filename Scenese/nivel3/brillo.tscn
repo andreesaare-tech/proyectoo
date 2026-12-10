@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://sprites/nivel3/flores_mariposas_frames.tres" id="1_frames"]
+[ext_resource type="Script" path="res://Scripts/animacion_aleatoria.gd" id="2_anim"]
+
+[node name="Brillo" type="AnimatedSprite2D"]
+sprite_frames = ExtResource("1_frames")
+animation = &"brillo"
+autoplay = "brillo"
+offset = Vector2(0, 0)
+script = ExtResource("2_anim")

@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/lluvia.gd" id="1_lluvia"]
+
+[node name="Lluvia" type="CanvasLayer"]
+layer = 5
+
+[node name="Gotas" type="Node2D" parent="."]
+script = ExtResource("1_lluvia")

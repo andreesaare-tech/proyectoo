@@ -1,0 +1,72 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://beyoq3ja228o"]
+
+[ext_resource type="Texture2D" uid="uid://crdly5vc3w817" path="res://sprites/nivel2/vapor_y_brasas.png" id="1_tex"]
+
+[sub_resource type="AtlasTexture" id="at_brasas_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_brasas_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_brasas_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_brasas_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_vapor_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_vapor_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_vapor_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="at_vapor_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(48, 0, 16, 16)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_brasas_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_brasas_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_brasas_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_brasas_3")
+}],
+"loop": 1,
+"name": &"brasas",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_vapor_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_vapor_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_vapor_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_vapor_3")
+}],
+"loop": 1,
+"name": &"vapor",
+"speed": 6.0
+}]
