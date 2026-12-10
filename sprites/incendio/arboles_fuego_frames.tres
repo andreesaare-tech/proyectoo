@@ -1,0 +1,138 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/incendio/arboles_fuego.png" id="1_tex"]
+
+[sub_resource type="AtlasTexture" id="at_arbol_alto_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_alto_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_alto_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_alto_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_redondo_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_redondo_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_redondo_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_redondo_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 48, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbusto_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 96, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_seco_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 144, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_seco_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 144, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_seco_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 144, 32, 48)
+
+[sub_resource type="AtlasTexture" id="at_arbol_seco_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 144, 32, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_arbol_alto_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_alto_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_alto_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_alto_3")
+}],
+"loop": true,
+"name": &"arbol_alto",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_arbol_redondo_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_redondo_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_redondo_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_redondo_3")
+}],
+"loop": true,
+"name": &"arbol_redondo",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_arbusto_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbusto_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbusto_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbusto_3")
+}],
+"loop": true,
+"name": &"arbusto",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("at_arbol_seco_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_seco_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_seco_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("at_arbol_seco_3")
+}],
+"loop": true,
+"name": &"arbol_seco",
+"speed": 8.0
+}]

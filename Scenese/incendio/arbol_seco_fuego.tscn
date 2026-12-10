@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://sprites/incendio/arboles_fuego_frames.tres" id="1_frames"]
+[ext_resource type="Script" path="res://Scripts/animacion_aleatoria.gd" id="2_anim"]
+
+[node name="ArbolSecoFuego" type="AnimatedSprite2D"]
+sprite_frames = ExtResource("1_frames")
+animation = &"arbol_seco"
+autoplay = "arbol_seco"
+offset = Vector2(0, -24)
+script = ExtResource("2_anim")

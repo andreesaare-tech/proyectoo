@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://sprites/incendio/fuego_humo_frames.tres" id="1_frames"]
+[ext_resource type="Script" path="res://Scripts/animacion_aleatoria.gd" id="2_anim"]
+
+[node name="Humo" type="AnimatedSprite2D"]
+sprite_frames = ExtResource("1_frames")
+animation = &"humo"
+autoplay = "humo"
+offset = Vector2(0, -8)
+script = ExtResource("2_anim")
+modulate = Color(1, 1, 1, 0.8)
+speed_scale = 0.6
