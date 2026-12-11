@@ -3,6 +3,7 @@
 [ext_resource type="Script" path="res://Scripts/hud_palabra.gd" id="1_hud"]
 [ext_resource type="FontFile" path="res://fonts/PixelOperator8.ttf" id="2_font"]
 [ext_resource type="Texture2D" path="res://sprites/corazones.png" id="3_corazones"]
+[ext_resource type="PackedScene" path="res://Scenese/menu_pausa.tscn" id="4_pausa"]
 
 [sub_resource type="FontVariation" id="FontEspaciada"]
 base_font = ExtResource("2_font")
@@ -95,3 +96,5 @@ mouse_filter = 2
 texture = SubResource("CorazonLleno")
 expand_mode = 1
 stretch_mode = 5
+
+[node name="MenuPausa" parent="." instance=ExtResource("4_pausa")]
