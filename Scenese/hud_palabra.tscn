@@ -2,14 +2,25 @@
 
 [ext_resource type="Script" path="res://Scripts/hud_palabra.gd" id="1_hud"]
 [ext_resource type="FontFile" path="res://fonts/PixelOperator8.ttf" id="2_font"]
+[ext_resource type="Texture2D" path="res://sprites/corazones.png" id="3_corazones"]
 
 [sub_resource type="FontVariation" id="FontEspaciada"]
 base_font = ExtResource("2_font")
 spacing_glyph = 8
 
+[sub_resource type="AtlasTexture" id="CorazonLleno"]
+atlas = ExtResource("3_corazones")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="CorazonVacio"]
+atlas = ExtResource("3_corazones")
+region = Rect2(16, 0, 16, 16)
+
 [node name="HudPalabra" type="CanvasLayer"]
 layer = 10
 script = ExtResource("1_hud")
+corazon_lleno = SubResource("CorazonLleno")
+corazon_vacio = SubResource("CorazonVacio")
 
 [node name="Texto" type="Label" parent="."]
 anchors_preset = 12
@@ -52,3 +63,35 @@ theme_override_font_sizes/font_size = 44
 text = "¡FRASE COMPLETA!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Vidas" type="HBoxContainer" parent="."]
+offset_left = 20.0
+offset_top = 16.0
+offset_right = 212.0
+offset_bottom = 64.0
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="Corazon1" type="TextureRect" parent="Vidas"]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+texture = SubResource("CorazonLleno")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Corazon2" type="TextureRect" parent="Vidas"]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+texture = SubResource("CorazonLleno")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Corazon3" type="TextureRect" parent="Vidas"]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+texture = SubResource("CorazonLleno")
+expand_mode = 1
+stretch_mode = 5
