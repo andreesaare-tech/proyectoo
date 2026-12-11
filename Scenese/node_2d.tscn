@@ -75,7 +75,7 @@ position = Vector2(58, 504)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=963155318]
 position = Vector2(20, 5)
-zoom = Vector2(2.5, 2.5)
+zoom = Vector2(3, 3)
 limit_left = -4
 limit_top = -429
 limit_right = 3424
