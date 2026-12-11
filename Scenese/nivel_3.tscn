@@ -15,8 +15,8 @@
 [ext_resource type="PackedScene" path="res://Scenese/nivel3/cerezo.tscn" id="13_cerezo"]
 [ext_resource type="PackedScene" path="res://Scenese/nivel3/arbusto_flores.tscn" id="14_arbusto_flores"]
 [ext_resource type="PackedScene" path="res://Scenese/nivel3/pino.tscn" id="15_pino"]
-[ext_resource type="PackedScene" path="res://coin.tscn" id="monedas_coin"]
 [ext_resource type="PackedScene" path="res://Scenese/hud_palabra.tscn" id="hud_palabra"]
+[ext_resource type="PackedScene" uid="uid://c7ylgmr7konnl" path="res://coin.tscn" id="monedas_coin"]
 
 [sub_resource type="WorldBoundaryShape2D" id="Boundary_piso"]
 
@@ -468,101 +468,102 @@ tile_set = ExtResource("2_tileset")
 position = Vector2(0, 60)
 shape = SubResource("Boundary_kill")
 
-[node name="Monedas" type="Node2D" parent="."]
+[node name="Monedas" type="Node2D" parent="." unique_id=352838049]
 
-[node name="Moneda1" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda1" parent="Monedas" unique_id=1651241786 instance=ExtResource("monedas_coin")]
 position = Vector2(104, -8)
 
-[node name="Moneda2" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda2" parent="Monedas" unique_id=30564814 instance=ExtResource("monedas_coin")]
 position = Vector2(248, -40)
 
-[node name="Moneda3" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda3" parent="Monedas" unique_id=81422195 instance=ExtResource("monedas_coin")]
 position = Vector2(312, -24)
 
-[node name="Moneda4" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda4" parent="Monedas" unique_id=306467753 instance=ExtResource("monedas_coin")]
 position = Vector2(376, -24)
 
-[node name="Moneda5" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda5" parent="Monedas" unique_id=447299821 instance=ExtResource("monedas_coin")]
 position = Vector2(440, -40)
 
-[node name="Moneda6" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda6" parent="Monedas" unique_id=1762928290 instance=ExtResource("monedas_coin")]
 position = Vector2(504, -24)
 
-[node name="Moneda7" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda7" parent="Monedas" unique_id=1657999591 instance=ExtResource("monedas_coin")]
 position = Vector2(568, -40)
 
-[node name="Moneda8" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda8" parent="Monedas" unique_id=856853871 instance=ExtResource("monedas_coin")]
 position = Vector2(696, -40)
 
-[node name="Moneda9" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda9" parent="Monedas" unique_id=216985233 instance=ExtResource("monedas_coin")]
 position = Vector2(760, -104)
 
-[node name="Moneda10" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda10" parent="Monedas" unique_id=441671106 instance=ExtResource("monedas_coin")]
 position = Vector2(824, -168)
 
-[node name="Moneda11" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda11" parent="Monedas" unique_id=659773240 instance=ExtResource("monedas_coin")]
 position = Vector2(952, -152)
 
-[node name="Moneda12" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda12" parent="Monedas" unique_id=1675276640 instance=ExtResource("monedas_coin")]
 position = Vector2(1000, -184)
 
-[node name="Moneda13" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda13" parent="Monedas" unique_id=1873203995 instance=ExtResource("monedas_coin")]
 position = Vector2(1048, -152)
 
-[node name="Moneda14" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda14" parent="Monedas" unique_id=1366669052 instance=ExtResource("monedas_coin")]
 position = Vector2(1096, -120)
 
-[node name="Moneda15" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda15" parent="Monedas" unique_id=1151246511 instance=ExtResource("monedas_coin")]
 position = Vector2(1176, -88)
 
-[node name="Moneda16" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda16" parent="Monedas" unique_id=605768143 instance=ExtResource("monedas_coin")]
 position = Vector2(1320, -120)
 
-[node name="Moneda17" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda17" parent="Monedas" unique_id=1715687983 instance=ExtResource("monedas_coin")]
 position = Vector2(1416, -120)
 
-[node name="Moneda18" parent="Monedas" instance=ExtResource("monedas_coin")]
-position = Vector2(1512, -120)
+[node name="Moneda18" parent="Monedas" unique_id=274761514 instance=ExtResource("monedas_coin")]
+position = Vector2(1791, -406)
 
-[node name="Moneda19" parent="Monedas" instance=ExtResource("monedas_coin")]
-position = Vector2(1640, -88)
+[node name="Moneda19" parent="Monedas" unique_id=1601338249 instance=ExtResource("monedas_coin")]
+position = Vector2(2137, -409)
 
-[node name="Moneda20" parent="Monedas" instance=ExtResource("monedas_coin")]
-position = Vector2(1736, -120)
+[node name="Moneda20" parent="Monedas" unique_id=360317657 instance=ExtResource("monedas_coin")]
+position = Vector2(2050, -407)
 
-[node name="Moneda21" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda21" parent="Monedas" unique_id=2041994539 instance=ExtResource("monedas_coin")]
 position = Vector2(1784, -152)
 
-[node name="Moneda22" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda22" parent="Monedas" unique_id=1489416832 instance=ExtResource("monedas_coin")]
 position = Vector2(1832, -184)
 
-[node name="Moneda23" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda23" parent="Monedas" unique_id=1130180228 instance=ExtResource("monedas_coin")]
 position = Vector2(1880, -152)
 
-[node name="Moneda24" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda24" parent="Monedas" unique_id=796897833 instance=ExtResource("monedas_coin")]
 position = Vector2(1928, -184)
 
-[node name="Moneda25" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda25" parent="Monedas" unique_id=1137812186 instance=ExtResource("monedas_coin")]
 position = Vector2(1976, -136)
 
-[node name="Moneda26" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda26" parent="Monedas" unique_id=529229388 instance=ExtResource("monedas_coin")]
 position = Vector2(2072, -104)
 
-[node name="Moneda27" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda27" parent="Monedas" unique_id=1098977077 instance=ExtResource("monedas_coin")]
 position = Vector2(2152, -104)
 
-[node name="Moneda28" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda28" parent="Monedas" unique_id=1567752585 instance=ExtResource("monedas_coin")]
 position = Vector2(2200, -120)
 
-[node name="Moneda29" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda29" parent="Monedas" unique_id=1634012623 instance=ExtResource("monedas_coin")]
 position = Vector2(2264, -104)
 
-[node name="Moneda30" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda30" parent="Monedas" unique_id=1069828423 instance=ExtResource("monedas_coin")]
 position = Vector2(2376, -104)
 
-[node name="Moneda31" parent="Monedas" instance=ExtResource("monedas_coin")]
+[node name="Moneda31" parent="Monedas" unique_id=1093269004 instance=ExtResource("monedas_coin")]
 position = Vector2(2568, -88)
 
-[node name="HudPalabra" parent="." instance=ExtResource("hud_palabra")]
-frase = "EL FUTURO DEL BOSQUE\nESTÁ EN TUS MANOS"
+[node name="HudPalabra" parent="." unique_id=1914477398 instance=ExtResource("hud_palabra")]
+frase = "EL FUTURO DEL BOSQUE
+ESTÁ EN TUS MANOS"
 siguiente_nivel = ""
