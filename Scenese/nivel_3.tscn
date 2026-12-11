@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" path="res://Scenese/nivel3/cerezo.tscn" id="13_cerezo"]
 [ext_resource type="PackedScene" path="res://Scenese/nivel3/arbusto_flores.tscn" id="14_arbusto_flores"]
 [ext_resource type="PackedScene" path="res://Scenese/nivel3/pino.tscn" id="15_pino"]
+[ext_resource type="AudioStream" uid="uid://ckndbnr33ul6i" path="res://sounds/Birds and Wind - Ambient.ogg" id="18_pp4ga"]
 [ext_resource type="PackedScene" path="res://Scenese/hud_palabra.tscn" id="hud_palabra"]
 [ext_resource type="PackedScene" uid="uid://c7ylgmr7konnl" path="res://coin.tscn" id="monedas_coin"]
 
@@ -567,3 +568,8 @@ position = Vector2(2568, -88)
 frase = "EL FUTURO DEL BOSQUE
 ESTÁ EN TUS MANOS"
 siguiente_nivel = ""
+
+[node name="effect_birds" type="AudioStreamPlayer2D" parent="." unique_id=1423802936]
+stream = ExtResource("18_pp4ga")
+volume_db = 24.0
+autoplay = true

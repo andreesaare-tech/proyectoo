@@ -6,7 +6,7 @@ extends CharacterBody2D
 var facing_direction = 1
 #crear la variable que permita instanciar 
 var is_attcking: bool=false
-const SPEED = 200.0
+const SPEED = 150.0
 const JUMP_VELOCITY = -400.0
 #Crear una referencia al nudo de animacion
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
